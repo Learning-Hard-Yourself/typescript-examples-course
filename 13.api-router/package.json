@@ -1,0 +1,15 @@
+{
+  "name": "api-router",
+  "version": "1.0.0",
+  "description": "Type-safe API router with template literal types, NoInfer, and module augmentation",
+  "type": "module",
+  "scripts": {
+    "start": "npx tsx src/main.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.9.0"
+  },
+  "keywords": ["typescript"],
+  "license": "MIT"
+}

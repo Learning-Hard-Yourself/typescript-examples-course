@@ -1,0 +1,15 @@
+{
+  "name": "state-manager",
+  "version": "1.0.0",
+  "description": "Redux-like store with DeepReadonly, discriminated union actions, and immutable updates",
+  "type": "module",
+  "scripts": {
+    "start": "npx tsx src/main.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.9.0"
+  },
+  "keywords": ["typescript"],
+  "license": "MIT"
+}

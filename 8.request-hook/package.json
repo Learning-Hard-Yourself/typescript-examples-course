@@ -1,0 +1,15 @@
+{
+  "name": "request-hook",
+  "version": "1.0.0",
+  "description": "Framework-agnostic async request hook using Parameters, ReturnType, and Awaited",
+  "type": "module",
+  "scripts": {
+    "start": "npx tsx src/main.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.9.0"
+  },
+  "keywords": ["typescript"],
+  "license": "MIT"
+}
