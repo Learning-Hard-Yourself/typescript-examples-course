@@ -4,12 +4,16 @@
   "description": "Generic schema validator with keyof constraints and fluent API",
   "type": "module",
   "scripts": {
-    "start": "npx tsx src/main.ts"
+    "start": "npx tsx src/main.ts",
+    "test": "node --import tsx --test tests/**/*.test.ts"
   },
   "devDependencies": {
+    "@types/node": "^25.2.3",
     "tsx": "^4.19.0",
     "typescript": "^5.9.0"
   },
-  "keywords": ["typescript"],
+  "keywords": [
+    "typescript"
+  ],
   "license": "MIT"
 }

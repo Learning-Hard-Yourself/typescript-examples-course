@@ -1,11 +1,11 @@
-import type { DeepReadonly, Action } from './types.js';
+import type { Action, DeepReadonly } from './types.js';
 
-export class Store<T> {
+export class Store<T, A = Action> {
   private _state: T;
   private listeners: Set<() => void> = new Set();
-  private reducer: (state: T, action: Action) => T;
+  private reducer: (state: T, action: A) => T;
 
-  constructor(reducer: (state: T, action: Action) => T, initialState: T) {
+  constructor(reducer: (state: T, action: A) => T, initialState: T) {
     this.reducer = reducer;
     this._state = initialState;
   }
@@ -14,7 +14,7 @@ export class Store<T> {
     return this._state as DeepReadonly<T>;
   }
 
-  dispatch(action: Action): void {
+  dispatch(action: A): void {
     this._state = this.reducer(this._state, action);
     this.listeners.forEach(fn => fn());
   }
